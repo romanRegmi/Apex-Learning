@@ -107,8 +107,6 @@ public class MyTestClass {
 }
 ```
 
-
-
 ## Apex Test Best practices
 - Bulk test
 - Create test records and don't use org records

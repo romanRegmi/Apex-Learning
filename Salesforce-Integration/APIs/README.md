@@ -1,4 +1,14 @@
-In the world of APIs, there are two main ways to receive updates from a data source : Polling and Webhooks.
+
+
+
+
+
+
+
+
+
+
+There are two main ways to receive updates from a data source : Polling and Webhooks.
 
 𝗔𝗣𝗜 𝗣𝗼𝗹𝗹𝗶𝗻𝗴 is a pull-based approach, where the client periodically requests data from the server.
 
